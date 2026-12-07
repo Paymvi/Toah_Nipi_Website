@@ -231,8 +231,7 @@ p[class*="eyebrow"][class*="eyebrow"]::before {
   .feature-card-link,
   .lodge-inquiry-link,
   .thanksgiving-link,
-  .partner-text-link,
-  .newsletter-archive-links a {
+  .partner-text-link {
     position: relative;
   }
 
@@ -240,8 +239,7 @@ p[class*="eyebrow"][class*="eyebrow"]::before {
   .feature-card-link::before,
   .lodge-inquiry-link::before,
   .thanksgiving-link::before,
-  .partner-text-link::before,
-  .newsletter-archive-links a::before {
+  .partner-text-link::before {
     content: "";
     position: absolute;
     top: 50%;

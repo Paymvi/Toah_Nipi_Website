@@ -43,7 +43,6 @@ The footer also links to the **Privacy Notice** (`/privacy`) and the **Accessibi
 
 - **Give buttons** go to Toah Nipi's donation page on Qgiv.
 - **Family Camp registration buttons** go to registration forms at `forms.toahnipi.org`.
-- **Past newsletters** open on Flodesk.
 - **"Open in Google Maps"** opens Google Maps.
 - **Social icons** go to Instagram, Facebook, and LinkedIn.
 
@@ -66,7 +65,7 @@ The homepage is where most visitors arrive. It explains what Toah Nipi is and po
 *"What's waiting for you" is a carousel of things to do on the property. A "Find us in Rindge" panel with a Google Maps link sits just above it.*
 
 ![A "Start planning your visit" banner over a snowy bridge, followed by a newsletter sign-up form asking for first name, last name, and email](docs/screenshots/home-newsletter-desktop.jpg)
-*The page ends with a "Plan your stay" button that goes to Contact, then a newsletter sign-up with links to past newsletters.*
+*The page ends with a "Plan your stay" button that goes to Contact, then a newsletter sign-up.*
 
 ### Lodging
 

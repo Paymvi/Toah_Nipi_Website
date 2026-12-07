@@ -143,7 +143,7 @@ export default function Privacy() {
           <p>
             Our website links to services run by other organizations, including
             event registration forms (hosted by Tally), online donation pages,
-            social media, Google Maps, our newsletter archive, and downloadable
+            social media, Google Maps, and downloadable
             documents. Those services have their own privacy practices, and
             this notice does not cover them. Please review their privacy
             policies before sharing information with them.

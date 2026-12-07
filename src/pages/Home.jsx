@@ -399,26 +399,6 @@ export default function Home() {
             Sign up to receive occasional updates, stories, events, and announcements
             from Toah Nipi Christian Retreat Center.
           </p>
-
-          <div className="newsletter-archive-links">
-            <a
-              href="https://view.flodesk.com/emails/680bc7fbffcd011540d83bf1"
-              target="_blank"
-              rel="noreferrer"
-            >
-              View our Spring 2025 Newsletter
-            </a>
-
-            <span aria-hidden="true">•</span>
-
-            <a
-              href="https://view.flodesk.com/emails/672a82f4bb0d98073d2e4074"
-              target="_blank"
-              rel="noreferrer"
-            >
-              View our Fall 2024 Newsletter
-            </a>
-          </div>
         </div>
 
         <form

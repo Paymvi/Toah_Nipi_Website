@@ -848,50 +848,6 @@
   line-height: 1.7;
 }
 
-.newsletter-archive-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  margin-top: 28px;
-  color: rgba(52, 56, 20, 0.55);
-  font-size: 0.887rem;
-  line-height: 1.5;
-}
-
-/* Keep the enlarged tap areas of wrapped links (components.css) apart */
-@media (max-width: 720px), (pointer: coarse) {
-  .newsletter-archive-links {
-    row-gap: 22px;
-  }
-}
-
-/* The links stack on phones, so the dot would dangle */
-@media (max-width: 720px) {
-  .newsletter-archive-links span {
-    display: none;
-  }
-}
-
-.newsletter-archive-links a {
-  color: rgba(52, 56, 20, 0.62);
-  text-decoration: none;
-  border-bottom: 1px solid rgba(52, 56, 20, 0.22);
-  transition:
-    color 180ms ease,
-    border-color 180ms ease,
-    opacity 180ms ease;
-}
-
-.newsletter-archive-links a:hover {
-  color: var(--tn-green);
-  border-color: var(--tn-green);
-}
-
-.newsletter-archive-links span {
-  color: rgba(52, 56, 20, 0.32);
-}
-
 .newsletter-form {
   padding: clamp(28px, 3.5vw, 40px);
   display: grid;
