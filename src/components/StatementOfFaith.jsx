@@ -1,5 +1,5 @@
 const faithItems = [
-  "The only true God, the almighty Creator of all things, existing eternally in three persons—Father, Son, and Holy Spirit—full of love and glory.",
+  "The only triune God, the almighty Creator of all things, existing eternally in three persons Father; Son; and Holy Spirit; full of love and glory.",
   "The unique divine inspiration, entire trustworthiness, and authority of the Bible.",
   "The value and dignity of all people: created in God's image to live in love and holiness, but alienated from God and each other because of our sin and guilt, and justly subject to God’s wrath.",
   "Jesus Christ, fully human and fully divine, who lived as a perfect example, who assumed the judgment due sinners by dying in our place, and who was bodily raised from the dead and ascended as Savior and Lord.",
